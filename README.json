@@ -46,7 +46,7 @@
                 "open_issues": 47,
                 "owner": "vinniefalco",
                 "repo": "LuaBridge",
-                "stars": 1791,
+                "stars": 1790,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -262,7 +262,7 @@
                 "open_issues": 10,
                 "owner": "ers35",
                 "repo": "luastatic",
-                "stars": 883,
+                "stars": 882,
                 "topics": [
                   "lua"
                 ]
@@ -651,7 +651,7 @@
                 "open_issues": 23,
                 "owner": "rxi",
                 "repo": "lume",
-                "stars": 1250,
+                "stars": 1248,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -735,7 +735,7 @@
                     "open_issues": 2,
                     "owner": "love2d-community",
                     "repo": "awesome-love2d",
-                    "stars": 4576,
+                    "stars": 4575,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -762,7 +762,7 @@
                     "open_issues": 6,
                     "owner": "rxi",
                     "repo": "lurker",
-                    "stars": 382,
+                    "stars": 381,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:31:51.080Z"
@@ -1045,7 +1045,7 @@
                 "open_issues": 2,
                 "owner": "bungle",
                 "repo": "awesome-resty",
-                "stars": 2478,
+                "stars": 2479,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -1105,10 +1105,10 @@
                     "language": "Lua",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-23T09:13:42Z",
-                    "open_issues": 239,
+                    "open_issues": 238,
                     "owner": "Kong",
                     "repo": "kong",
-                    "stars": 44431,
+                    "stars": 44433,
                     "topics": [
                       "ai",
                       "ai-gateway",
@@ -1211,7 +1211,7 @@
                 "open_issues": 9,
                 "owner": "mpeterv",
                 "repo": "argparse",
-                "stars": 290,
+                "stars": 289,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -1461,7 +1461,7 @@
                 "open_issues": 16,
                 "owner": "bungle",
                 "repo": "lua-resty-template",
-                "stars": 924,
+                "stars": 923,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -1559,7 +1559,7 @@
                 "open_issues": 9,
                 "owner": "Yonaba",
                 "repo": "30log",
-                "stars": 485,
+                "stars": 484,
                 "topics": [
                   "lua",
                   "object-oriented",
@@ -1651,7 +1651,7 @@
                 "open_issues": 1,
                 "owner": "Tieske",
                 "repo": "date",
-                "stars": 275,
+                "stars": 276,
                 "topics": [
                   "date",
                   "datetime",
@@ -1877,7 +1877,7 @@
                     "open_issues": 28,
                     "owner": "rxi",
                     "repo": "json.lua",
-                    "stars": 2204,
+                    "stars": 2203,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:31:51.080Z"
@@ -1947,7 +1947,7 @@
                     "open_issues": 9,
                     "owner": "Phrogz",
                     "repo": "SLAXML",
-                    "stars": 165,
+                    "stars": 164,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:31:51.080Z"
@@ -2356,10 +2356,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-09-02T18:57:48Z",
-                "open_issues": 106,
+                "open_issues": 107,
                 "owner": "lunarmodules",
                 "repo": "luasocket",
-                "stars": 2030,
+                "stars": 2031,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -2377,10 +2377,10 @@
                 "language": "Lua",
                 "license": "MIT",
                 "last_commit": "2026-11-22T10:53:06Z",
-                "open_issues": 69,
+                "open_issues": 70,
                 "owner": "daurnimator",
                 "repo": "lua-http",
-                "stars": 875,
+                "stars": 876,
                 "topics": [
                   "cqueues",
                   "http",
@@ -2805,7 +2805,7 @@
                 "open_issues": 46,
                 "owner": "mpeterv",
                 "repo": "luacheck",
-                "stars": 2055,
+                "stars": 2054,
                 "topics": [
                   "linter",
                   "lua"
@@ -3000,7 +3000,7 @@
                 "open_issues": 97,
                 "owner": "luvit",
                 "repo": "luvit",
-                "stars": 3971,
+                "stars": 3972,
                 "topics": [
                   "hacktoberfest",
                   "libuv",
@@ -3072,11 +3072,11 @@
                 "id": 8986217,
                 "language": "Lua",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T21:15:43Z",
-                "open_issues": 1407,
+                "last_commit": "2026-12-01T01:39:01Z",
+                "open_issues": 1414,
                 "owner": "koreader",
                 "repo": "koreader",
-                "stars": 31446,
+                "stars": 31476,
                 "topics": [
                   "cbz",
                   "djvu",
@@ -3208,7 +3208,7 @@
                 "open_issues": 2,
                 "owner": "love2d-community",
                 "repo": "awesome-love2d",
-                "stars": 4576,
+                "stars": 4575,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3235,7 +3235,7 @@
                 "open_issues": 2,
                 "owner": "bungle",
                 "repo": "awesome-resty",
-                "stars": 2478,
+                "stars": 2479,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -3250,7 +3250,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:38:13.686Z",
+    "last_updated": "2026-12-01T06:41:58.403Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of quality Lua packages and resources.",
@@ -3259,10 +3259,10 @@
       "language": null,
       "license": null,
       "last_commit": "2024-08-11T17:32:00Z",
-      "open_issues": 52,
+      "open_issues": 51,
       "owner": "LewisJEllis",
       "repo": "awesome-lua",
-      "stars": 4597,
+      "stars": 4598,
       "topics": []
     },
     "original_repository_sha": "5cda10f263190f2c926d95652044a17ef937d6f8",
