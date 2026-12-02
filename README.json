@@ -18,7 +18,7 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-04-01T00:54:16Z",
-                "open_issues": 128,
+                "open_issues": 129,
                 "owner": "yuin",
                 "repo": "gopher-lua",
                 "stars": 7013,
@@ -67,7 +67,7 @@
                 "open_issues": 114,
                 "owner": "moonsharp-devs",
                 "repo": "moonsharp",
-                "stars": 1631,
+                "stars": 1632,
                 "topics": [
                   "c-sharp",
                   "debugger",
@@ -97,7 +97,7 @@
                 "open_issues": 64,
                 "owner": "scoder",
                 "repo": "lupa",
-                "stars": 1165,
+                "stars": 1166,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:31:51.080Z"
@@ -523,7 +523,7 @@
                 "open_issues": 40,
                 "owner": "lunarmodules",
                 "repo": "Penlight",
-                "stars": 2141,
+                "stars": 2142,
                 "topics": [
                   "lua",
                   "lua-library",
@@ -735,7 +735,7 @@
                     "open_issues": 2,
                     "owner": "love2d-community",
                     "repo": "awesome-love2d",
-                    "stars": 4575,
+                    "stars": 4576,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -1105,10 +1105,10 @@
                     "language": "Lua",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-23T09:13:42Z",
-                    "open_issues": 238,
+                    "open_issues": 237,
                     "owner": "Kong",
                     "repo": "kong",
-                    "stars": 44433,
+                    "stars": 44438,
                     "topics": [
                       "ai",
                       "ai-gateway",
@@ -1359,10 +1359,10 @@
                     "language": "C++",
                     "license": "NOASSERTION",
                     "last_commit": "2026-03-12T10:21:59Z",
-                    "open_issues": 5,
+                    "open_issues": 7,
                     "owner": "LuaLanes",
                     "repo": "lanes",
-                    "stars": 542,
+                    "stars": 541,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:31:51.080Z"
@@ -2377,7 +2377,7 @@
                 "language": "Lua",
                 "license": "MIT",
                 "last_commit": "2026-11-22T10:53:06Z",
-                "open_issues": 70,
+                "open_issues": 71,
                 "owner": "daurnimator",
                 "repo": "lua-http",
                 "stars": 876,
@@ -2805,7 +2805,7 @@
                 "open_issues": 46,
                 "owner": "mpeterv",
                 "repo": "luacheck",
-                "stars": 2054,
+                "stars": 2055,
                 "topics": [
                   "linter",
                   "lua"
@@ -3072,11 +3072,11 @@
                 "id": 8986217,
                 "language": "Lua",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T01:39:01Z",
-                "open_issues": 1414,
+                "last_commit": "2026-12-02T13:45:58Z",
+                "open_issues": 1418,
                 "owner": "koreader",
                 "repo": "koreader",
-                "stars": 31476,
+                "stars": 31511,
                 "topics": [
                   "cbz",
                   "djvu",
@@ -3208,7 +3208,7 @@
                 "open_issues": 2,
                 "owner": "love2d-community",
                 "repo": "awesome-love2d",
-                "stars": 4575,
+                "stars": 4576,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3250,7 +3250,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:41:58.403Z",
+    "last_updated": "2026-12-02T13:47:22.432Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of quality Lua packages and resources.",
